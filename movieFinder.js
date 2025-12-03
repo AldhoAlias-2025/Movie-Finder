@@ -1,6 +1,7 @@
-const APILINK = 'https://api.themoviedb.org/3/discover/movie?sort_by=popularity.desc&api_key=b369174abde164d02b55e3a867f66dd9';
+//this code will only work if you provide your API key 
+const APILINK = 'https://api.themoviedb.org/3/discover/movie?sort_by=popularity.desc&api_key= ';//insert the api key from themoviedb site here , after api_key= 
 const IMGPATH = 'https://image.tmdb.org/t/p/w1280';  //here w1280 representes the width of the image 
-const SEARCHAPI = "https://api.themoviedb.org/3/search/movie?&api_key=b369174abde164d02b55e3a867f66dd9&query=";
+const SEARCHAPI = "https://api.themoviedb.org/3/search/movie?&api_key=    &query=";//here insert api key between api_key= and &query
 
 
 const section = document.getElementById("section");
